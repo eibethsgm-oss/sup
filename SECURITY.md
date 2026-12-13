@@ -1,41 +1,25 @@
-<!-- BEGIN MICROSOFT SECURITY.MD V0.0.5 BLOCK -->
+# Security Policy
 
-## Security
+## Scope
 
-Microsoft takes the security of our software products and services seriously, which includes all source code repositories managed through our GitHub organizations, which include [Microsoft](https://github.com/Microsoft), [Azure](https://github.com/Azure), [DotNet](https://github.com/dotnet), [AspNet](https://github.com/aspnet), [Xamarin](https://github.com/xamarin), and [our GitHub organizations](https://opensource.microsoft.com/).
+This policy applies to security issues in changes maintained in this fork. It does not replace the security policy of the upstream Microsoft project. If a vulnerability affects software owned and maintained by upstream, follow that upstream project's official disclosure process.
 
-If you believe you have found a security vulnerability in any Microsoft-owned repository that meets [Microsoft's definition of a security vulnerability](https://docs.microsoft.com/en-us/previous-versions/tn-archive/cc751383(v=technet.10)), please report it to us as described below.
+## Reporting a vulnerability in this repository
 
-## Reporting Security Issues
+**Do not disclose vulnerability details in public issues, discussions, pull requests, or commits.**
 
-**Please do not report security vulnerabilities through public GitHub issues.**
+If GitHub's private vulnerability reporting is enabled for this repository, use the private report feature:
 
-Instead, please report them to the Microsoft Security Response Center (MSRC) at [https://msrc.microsoft.com/create-report](https://msrc.microsoft.com/create-report).
+https://github.com/eibethsgm-oss/sup/security/advisories/new
 
-If you prefer to submit without logging in, send email to [secure@microsoft.com](mailto:secure@microsoft.com).  If possible, encrypt your message with our PGP key; please download it from the [Microsoft Security Response Center PGP Key page](https://www.microsoft.com/en-us/msrc/pgp-key-msrc).
+If the private report feature is unavailable, contact the repository maintainer through the GitHub profile at https://github.com/eibethsgm-oss and request a private reporting channel. Do not send exploit details, secrets, personal data, or proof-of-concept payloads until a private channel has been confirmed.
 
-You should receive a response within 24 hours. If for some reason you do not, please follow up via email to ensure we received your original message. Additional information can be found at [microsoft.com/msrc](https://www.microsoft.com/msrc). 
+## Information to include after a private channel is established
 
-Please include the requested information listed below (as much as you can provide) to help us better understand the nature and scope of the possible issue:
+- Affected file paths and commit or branch.
+- Impact and security boundary affected.
+- Minimal reproduction steps and safe proof of concept.
+- Relevant environment and configuration.
+- Suggested mitigation, if known.
 
-  * Type of issue (e.g. buffer overflow, SQL injection, cross-site scripting, etc.)
-  * Full paths of source file(s) related to the manifestation of the issue
-  * The location of the affected source code (tag/branch/commit or direct URL)
-  * Any special configuration required to reproduce the issue
-  * Step-by-step instructions to reproduce the issue
-  * Proof-of-concept or exploit code (if possible)
-  * Impact of the issue, including how an attacker might exploit the issue
-
-This information will help us triage your report more quickly.
-
-If you are reporting for a bug bounty, more complete reports can contribute to a higher bounty award. Please visit our [Microsoft Bug Bounty Program](https://microsoft.com/msrc/bounty) page for more details about our active programs.
-
-## Preferred Languages
-
-We prefer all communications to be in English.
-
-## Policy
-
-Microsoft follows the principle of [Coordinated Vulnerability Disclosure](https://www.microsoft.com/en-us/msrc/cvd).
-
-<!-- END MICROSOFT SECURITY.MD BLOCK -->
+Please allow the maintainer a reasonable opportunity to acknowledge and investigate the report before any public disclosure.
