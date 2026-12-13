@@ -7,12 +7,12 @@
 - Added a regression test and a read-only GitHub Actions workflow.
 
 ## Regression evidence
-- [Security Policy Regression Tests run 49150588379](https://github.com/eibethsgm-oss/sup/actions/runs/49150588379): passed.
+- [Security Policy Regression Tests run 49150588379](https://github.com/eibethsgm-oss/sup/actions/runs/49150588379): 2 tests passed, 0 failed.
 
 ## Residual risks / required maintainer action
 - Enable and test GitHub private vulnerability reporting in repository settings. If unavailable, request a secure channel without sending exploit details.
 - `main` branch protection remains a repository settings action.
-- The specification proposal's normative/experimental status still needs upstream reconciliation; no normative spec semantics were changed here.
+- The lockfile proposal's normative/experimental status still needs upstream reconciliation; no normative specification text was changed.
 
 ## Safety
 No `main` changes, force-push, merge, or deployment performed.
